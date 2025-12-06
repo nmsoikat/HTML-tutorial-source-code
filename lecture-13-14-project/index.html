@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Car Service Center</title>
+    <link rel="icon" href="./maintenance.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header,
+        footer {
+            background: #5a422e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #4f4647;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        section:first-of-type {
+            background: url('https://images.unsplash.com/photo-1704340142770-b52988e5b6eb?q=80&w=1700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+            height: 350px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        article {
+            display: inline-block;
+            vertical-align: top;
+            width: 280px;
+            min-height: 350px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        article img {
+            width: 100%;
+            height: auto;
+        }
+
+        form {
+            width: 350px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        form input,
+        form textarea {
+            min-width: 350px;
+            max-width: 350px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        form button {
+            margin-top: 10px;
+            padding: 10px;
+            background: #5a422e;
+            color: white;
+            border: none;
+            width: 100px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Area -->
+    <header>
+        <h1>AutoFix Car Service Center</h1>
+        <p>Your trusted car repair partner</p>
+    </header>
+
+    <!-- Nav Area -->
+    <nav>
+        <a>Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Area -->
+    <section>
+        <h2>Premium Car Service & Repair</h2>
+        <p>We keep your car running smoothly and safely.</p>
+    </section>
+
+    <!-- Services Area -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <article>
+            <img src="https://placehold.co/400x250" alt="Engine Repair">
+            <h3>Engine Repair</h3>
+            <p>Engine diagnostics and complete repair.</p>
+            <a href="./details.html">Read More</a>
+        </article>
+
+        <article>
+            <img src="https://placehold.co/400x250" alt="Engine Repair">
+            <h3>Engine Repair</h3>
+            <p>Engine diagnostics and complete repair.</p>
+            <a>Read More</a>
+        </article>
+
+        <article>
+            <img src="https://placehold.co/400x250" alt="Engine Repair">
+            <h3>Engine Repair</h3>
+            <p>Engine diagnostics and complete repair.</p>
+            <a>Read More</a>
+        </article>
+
+        <article>
+            <img src="https://placehold.co/400x250" alt="Engine Repair">
+            <h3>Engine Repair</h3>
+            <p>Engine diagnostics and complete repair.</p>
+            <a>Read More</a>
+        </article>
+    </section>
+
+    <!-- Contact Us Area -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label>Name</label><br>
+            <input type="text">
+
+            <label>Car Model</label><br>
+            <input type="text">
+
+            <label>Email</label><br>
+            <input type="email">
+
+            <label>Your Message</label><br>
+            <textarea rows="5"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Footer Area -->
+    <footer>
+        <p>© 2025 AutoFix Car Service Center</p>
+    </footer>
+</body>
+
+</html>
